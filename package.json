@@ -19,8 +19,8 @@
     "test:hooks": "node --test .claude/hooks/block-raw-tooling.test.js"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.18.5",
+    "@arethetypeswrong/cli": "^0.18.6",
     "@changesets/cli": "^2.29.0",
-    "prettier": "^3.9.10"
+    "prettier": "^3.10.3"
   }
 }
